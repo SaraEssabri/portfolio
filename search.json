@@ -1,0 +1,247 @@
+[
+  {
+    "objectID": "stage.html",
+    "href": "stage.html",
+    "title": "Stages & expériences",
+    "section": "",
+    "text": "Nantes · avril – juin 2025 · 12 semaines\nStage de fin de deuxième année réalisé au sein du Service de la statistique, des études et de la recherche (SSER) du Ministère de la Justice, sous la responsabilité d’Arthur Lepan (Responsable enquête) et d’Élise Hamelin (cheffe de bureau).\nLe SSER est le service statistique ministériel chargé de produire les statistiques publiques de la Justice : il collecte, contrôle et diffuse les données sur l’activité judiciaire (civile, pénale, application des peines), et publie des notes et études à destination des décideurs publics et du grand public.\nMon stage s’est articulé autour de deux missions complémentaires : l’une centrée sur la fiabilisation des données en amont de leur diffusion, l’autre sur la modernisation de la production des notes statistiques."
+  },
+  {
+    "objectID": "stage.html#stage-ministère-de-la-justice-sser",
+    "href": "stage.html#stage-ministère-de-la-justice-sser",
+    "title": "Stages & expériences",
+    "section": "",
+    "text": "Nantes · avril – juin 2025 · 12 semaines\nStage de fin de deuxième année réalisé au sein du Service de la statistique, des études et de la recherche (SSER) du Ministère de la Justice, sous la responsabilité d’Arthur Lepan (Responsable enquête) et d’Élise Hamelin (cheffe de bureau).\nLe SSER est le service statistique ministériel chargé de produire les statistiques publiques de la Justice : il collecte, contrôle et diffuse les données sur l’activité judiciaire (civile, pénale, application des peines), et publie des notes et études à destination des décideurs publics et du grand public.\nMon stage s’est articulé autour de deux missions complémentaires : l’une centrée sur la fiabilisation des données en amont de leur diffusion, l’autre sur la modernisation de la production des notes statistiques."
+  },
+  {
+    "objectID": "stage.html#mission-1-tableau-de-bord-générique-de-contrôle-qualité",
+    "href": "stage.html#mission-1-tableau-de-bord-générique-de-contrôle-qualité",
+    "title": "Stages & expériences",
+    "section": "Mission 1 — Tableau de bord générique de contrôle qualité",
+    "text": "Mission 1 — Tableau de bord générique de contrôle qualité\nLe besoin. Avant diffusion, chaque enquête statistique doit être contrôlée (cohérence, valeurs aberrantes, ruptures de série). Ces contrôles étaient jusque-là dispersés et refaits manuellement pour chaque enquête.\nCe que j’ai conçu. Un tableau de bord générique en R / Shiny / Quarto, capable de s’appliquer à n’importe quelle enquête sans réécrire l’outil :\n\npiloté par des fichiers de configuration YAML (un par enquête), qui décrivent les contrôles à exécuter ;\nconnecté aux bases Oracle et PostgreSQL via dbplyr, avec des requêtes paresseuses (lazy) traduites en SQL ;\nun système de dispatch par convention de nommage : les fonctions de contrôle sont appelées dynamiquement selon leur nom, ce qui permet d’ajouter une enquête en écrivant son YAML et ses fonctions de contrôle R, sans modifier le cœur de l’outil ;\nun signalement à deux niveaux (alertes simples / erreurs bloquantes) restitué dans une interface bslib avec tableaux mis en forme.\n\nL’outil a été appliqué à plusieurs enquêtes du service (délégués du procureur, médiateurs, conciliateurs, cadres du parquet…)."
+  },
+  {
+    "objectID": "stage.html#mission-2-note-statistique-annuelle-delmed",
+    "href": "stage.html#mission-2-note-statistique-annuelle-delmed",
+    "title": "Stages & expériences",
+    "section": "Mission 2 — Note statistique annuelle « delmed »",
+    "text": "Mission 2 — Note statistique annuelle « delmed »\nLe besoin. Deux enquêtes voisines — les délégués du procureur et les médiateurs civils — faisaient l’objet de deux notes séparées, avec du code redondant et difficile à maintenir d’une année sur l’autre.\nCe que j’ai fait. J’ai reconstruit une note unifiée « delmed » en Quarto :\n\nfusion des deux publications en une architecture modulaire, où chaque section analytique (organisation des convocations, volumes d’activité, issues des mesures) est un module réutilisable ;\nconstruction d’un panel historique 2021–2025 combinant des sources de données hétérogènes via une table de correspondance ;\nutilisation des fonctions de mise en forme maison du service (thème graphique, palette, légendes normalisées) pour des visualisations ggplot2 conformes à la charte.\n\nLe résultat : une note plus rapide à reproduire chaque année et un code partagé entre les deux enquêtes."
+  },
+  {
+    "objectID": "stage.html#compétences-mobilisées",
+    "href": "stage.html#compétences-mobilisées",
+    "title": "Stages & expériences",
+    "section": "🚀 Compétences mobilisées",
+    "text": "🚀 Compétences mobilisées\n\nPlusieurs compétences du BUT mobilisées en contexte professionnel :\n\nAdministrer des données provenant de bases hétérogènes (Oracle, PostgreSQL) et automatiser leur contrôle.\nAnalyser et restituer des données statistiques publiques dans des notes destinées à des décideurs.\nGérer un projet de développement réutilisable (architecture générique, configuration, documentation).\nValoriser un travail technique : documentation, restitution orale (soutenance) et écrite (rapport de stage)."
+  },
+  {
+    "objectID": "stage.html#confidentialité",
+    "href": "stage.html#confidentialité",
+    "title": "Stages & expériences",
+    "section": "📸 Confidentialité",
+    "text": "📸 Confidentialité\n\nLes missions de ce stage portaient sur des données judiciaires confidentielles. Aucune capture d’écran, donnée réelle ou résultat chiffré n’est reproduit ici. Les éléments présentés se limitent à une description méthodologique et technique du travail réalisé."
+  },
+  {
+    "objectID": "projet4.html",
+    "href": "projet4.html",
+    "title": "Émissions de CO₂ et de NOx — Régression linéaire multiple",
+    "section": "",
+    "text": "← Retour aux projets"
+  },
+  {
+    "objectID": "projet4.html#présentation-générale",
+    "href": "projet4.html#présentation-générale",
+    "title": "Émissions de CO₂ et de NOx — Régression linéaire multiple",
+    "section": "📌 Présentation générale",
+    "text": "📌 Présentation générale\nProjet de modélisation statistique mené en groupe dans le cadre de la ressource Modélisation du BUT Science des Données. L’objectif : identifier et quantifier les facteurs techniques qui expliquent les émissions polluantes des véhicules BMW et Renault commercialisés en France, à partir des données d’homologation de l’ADEME.\nLe projet modélise successivement deux polluants aux origines chimiques distinctes :\n\nle CO₂ (gaz à effet de serre, lié à la consommation de carburant),\nles NOx (oxydes d’azote, polluants locaux liés aux conditions de combustion).\n\n\nRégression linéaire multiple\n\n\nSélection backward (AIC)\n\n\nValidation croisée K-fold\n\n\nDiagnostic des résidus\n\n\nR / ggplot2"
+  },
+  {
+    "objectID": "projet4.html#les-données",
+    "href": "projet4.html#les-données",
+    "title": "Émissions de CO₂ et de NOx — Régression linéaire multiple",
+    "section": "Les données",
+    "text": "Les données\nSource : ADEME / UTAC, en open data sur data.gouv.fr. Le jeu brut contient 20 880 véhicules ; après filtrage sur BMW et Renault, nettoyage et recodages, l’échantillon final retenu est de 1 340 véhicules.\nLe travail de préparation a été conséquent : suppression des variables redondantes (consommations, quasi-colinéaires avec le CO₂) et non informatives, gestion des valeurs manquantes, et recodage des variables qualitatives — construction d’une variable categorie (Berline, Citadine, Monospace, SUV/Sport, Utilitaire) à partir des libellés de modèles, regroupement des types de boîte et des énergies. Les véhicules hybrides et électriques ont été exclus pour garder un échantillon homogène sur le plan thermique."
+  },
+  {
+    "objectID": "projet4.html#ma-contribution",
+    "href": "projet4.html#ma-contribution",
+    "title": "Émissions de CO₂ et de NOx — Régression linéaire multiple",
+    "section": "👤 Ma contribution",
+    "text": "👤 Ma contribution\nLe projet a été mené à trois sans répartition figée : nous avons travaillé ensemble sur l’ensemble des étapes. J’ai notamment contribué à :\n\nla préparation et le recodage des données (construction de categorie, regroupement des modalités, traitement des valeurs manquantes) ;\nl’écriture du code R de modélisation : découpage train/test (70/30), régression multiple, sélection backward par AIC, validation croisée K-fold répétée ;\nle diagnostic des hypothèses (normalité, homoscédasticité) et la décision de transformer les NOx en logarithme pour corriger l’hétéroscédasticité ;\nl’interprétation des coefficients et la rédaction des conclusions, en particulier l’analyse du retournement de signe entre les deux modèles."
+  },
+  {
+    "objectID": "projet4.html#compétence-ciblée",
+    "href": "projet4.html#compétence-ciblée",
+    "title": "Émissions de CO₂ et de NOx — Régression linéaire multiple",
+    "section": "🚀 Compétence ciblée",
+    "text": "🚀 Compétence ciblée\n\nModéliser — Proposer un modèle statistique adapté à une problématique, l’estimer, l’évaluer et l’interpréter.\nApprentissages critiques :\n\nAC : choisir une méthode de modélisation adaptée à la nature des variables et à l’objectif (explication / prédiction)\nAC : estimer et sélectionner un modèle parcimonieux (sélection backward, critère AIC)\nAC : vérifier les hypothèses d’un modèle et appliquer une transformation corrective si nécessaire\nAC : évaluer la qualité prédictive d’un modèle (RMSE train/test, validation croisée) et interpréter les résultats"
+  },
+  {
+    "objectID": "projet4.html#démarche-et-résultats-clés",
+    "href": "projet4.html#démarche-et-résultats-clés",
+    "title": "Émissions de CO₂ et de NOx — Régression linéaire multiple",
+    "section": "📈 Démarche et résultats clés",
+    "text": "📈 Démarche et résultats clés\nModèle CO₂. La régression sur co2_mixte donne un R² ajusté de 0,876 — le modèle explique plus de 85 % de la variabilité. Les déterminants principaux sont la puissance, la masse et la catégorie du véhicule. Toutes les hypothèses du modèle linéaire (MCO) sont vérifiées, sans transformation.\nModèle NOx. Appliqué directement, le modèle viole la normalité et l’homoscédasticité (structure en entonnoir des résidus, due à quelques diesels très émetteurs). Une transformation logarithmique de la variable cible corrige ces violations : les coefficients s’interprètent alors comme des effets proportionnels sur les NOx.\nLe résultat le plus marquant — le retournement de signe. Le coefficient de l’énergie (Essence vs Diesel) change de signe entre les deux modèles :\n\npour le CO₂, l’essence émet davantage que le diesel (meilleur rendement thermique du diesel) ;\npour les NOx, l’essence émet bien moins (la combustion diesel, plus chaude et sous haute pression, favorise la formation d’oxydes d’azote).\n\nCe résultat illustre concrètement le compromis réglementaire CO₂/NOx : réduire un polluant en aggrave un autre, ce qui justifie la trajectoire vers l’hybridation et l’électrification."
+  },
+  {
+    "objectID": "projet4.html#preuves",
+    "href": "projet4.html#preuves",
+    "title": "Émissions de CO₂ et de NOx — Régression linéaire multiple",
+    "section": "📸 Preuves",
+    "text": "📸 Preuves\n\n\nDistribution du CO₂\n\nDistribution légèrement asymétrique à droite — régression applicable sans transformation.\n\n\nCoefficients du modèle CO₂ (IC 95 %)\n\nForest plot du modèle final : énergie, catégorie et masse ressortent comme principaux leviers.\n\n\nDistribution des NOx\n\nForte asymétrie à droite (queue lourde) — d’où la transformation logarithmique.\n\n\nCoefficients du modèle log(NOx) (IC 95 %)\n\nL’énergie (Essence vs Diesel) est cette fois fortement négative : le retournement de signe."
+  },
+  {
+    "objectID": "projet2.html",
+    "href": "projet2.html",
+    "title": "Reporting d’une analyse multivariée",
+    "section": "",
+    "text": "Dans le cadre de la SAÉ « Reporting d’une analyse multivariée », nous avons conçu en équipe un outil de restitution automatisée d’une analyse exploratoire de données, répondant à une problématique marketing : comment mieux cibler les actions marketing ?\nÀ partir d’un jeu de données de 2 240 clients d’un supermarché (29 variables socio-démographiques et d’achat, 6 campagnes marketing — Customer Personality Analysis, Kaggle), l’objectif était de segmenter les clients selon leurs habitudes d’achat et de produire des recommandations exploitables.\nLe projet illustre la complémentarité entre méthodes factorielles (ACP) et classification non supervisée (K-means), restituée dans une application Shiny interactive.\n🔗 Voir l’application Shiny"
+  },
+  {
+    "objectID": "projet2.html#présentation-générale",
+    "href": "projet2.html#présentation-générale",
+    "title": "Reporting d’une analyse multivariée",
+    "section": "",
+    "text": "Dans le cadre de la SAÉ « Reporting d’une analyse multivariée », nous avons conçu en équipe un outil de restitution automatisée d’une analyse exploratoire de données, répondant à une problématique marketing : comment mieux cibler les actions marketing ?\nÀ partir d’un jeu de données de 2 240 clients d’un supermarché (29 variables socio-démographiques et d’achat, 6 campagnes marketing — Customer Personality Analysis, Kaggle), l’objectif était de segmenter les clients selon leurs habitudes d’achat et de produire des recommandations exploitables.\nLe projet illustre la complémentarité entre méthodes factorielles (ACP) et classification non supervisée (K-means), restituée dans une application Shiny interactive.\n🔗 Voir l’application Shiny"
+  },
+  {
+    "objectID": "projet2.html#ma-contribution",
+    "href": "projet2.html#ma-contribution",
+    "title": "Reporting d’une analyse multivariée",
+    "section": "👤 Ma contribution",
+    "text": "👤 Ma contribution\nLe projet a été mené à trois et nous avons toutes contribué à l’ensemble. Je me suis plus particulièrement investie sur :\n\nLe prétraitement des données : imputation des revenus manquants par la médiane, suppression des valeurs aberrantes, recodage des modalités et création de variables dérivées (âge, ancienneté, dépenses totales, taux d’achat en promotion…).\nLa segmentation : standardisation, ACP (17 variables réduites à 5 composantes principales) puis K-means (k=6), avec une sous-segmentation du cluster le plus large.\nLa restitution dans l’application Shiny : mise en forme des résultats et des visualisations pour l’utilisateur final."
+  },
+  {
+    "objectID": "projet2.html#compétence-ciblée-analyser-statistiquement-les-données",
+    "href": "projet2.html#compétence-ciblée-analyser-statistiquement-les-données",
+    "title": "Reporting d’une analyse multivariée",
+    "section": "🚀 Compétence ciblée — Analyser statistiquement les données",
+    "text": "🚀 Compétence ciblée — Analyser statistiquement les données\nCe projet m’a permis de progresser dans l’analyse statistique multivariée et sa restitution. J’ai appris à :\n\nMener une démarche d’analyse exploratoire complète sur des données réelles, de la préparation à l’interprétation.\nArticuler méthodes factorielles et classification : utiliser l’ACP en amont du K-means pour réduire le bruit et la corrélation entre variables, et obtenir des clusters plus stables et interprétables.\nAutomatiser le reporting pour répondre au caractère récurrent des analyses, via des fonctions qui nomment les clusters, calculent un score de churn et génèrent des recommandations métier qui s’adaptent aux données."
+  },
+  {
+    "objectID": "projet2.html#apprentissages",
+    "href": "projet2.html#apprentissages",
+    "title": "Reporting d’une analyse multivariée",
+    "section": "📈 Apprentissages",
+    "text": "📈 Apprentissages\nÀ l’issue de ce projet, j’ai progressé sur :\n\nLa préparation rigoureuse des données en vue d’une analyse multivariée.\nLe choix argumenté d’une méthode statistique adaptée au besoin métier.\nLa mise en récit des résultats pour aboutir à une décision motivée (comprendre les profils, anticiper le départ des clients, agir par canal)."
+  },
+  {
+    "objectID": "projet2.html#preuves-des-compétences-acquises",
+    "href": "projet2.html#preuves-des-compétences-acquises",
+    "title": "Reporting d’une analyse multivariée",
+    "section": "📸 Preuves des compétences acquises",
+    "text": "📸 Preuves des compétences acquises\n\n\n Application Shiny — Accueil : vue d’ensemble de la base (clients à risque, dépense moyenne, chiffre d’affaires)\n\n\n Application Shiny — Profils clients : les 6 segments nommés automatiquement avec leurs caractéristiques\n\n\n Méthode de segmentation : ACP + K-means\n\n\n Contexte & données : 2 240 clients, 29 variables, 6 campagnes\n\n\n Prétraitement : nettoyage et variables dérivées\n\n\n Mécanismes du code : nommage des clusters, score de churn, recommandations\n\n\n← Retour aux projets"
+  },
+  {
+    "objectID": "logiciels.html",
+    "href": "logiciels.html",
+    "title": "Logiciels",
+    "section": "",
+    "text": "Les outils et logiciels que j’utilise pour le traitement et l’analyse de données.\n\n\nLangages de programmation\n\nPython : développement d’algorithmes et analyse de données.\nVBA : automatisation de tâches dans Excel et les applications Microsoft.\n\n\n\nExtraction & tableaux de bord\n\nQGIS : cartographie et analyse géospatiale.\nPower BI : visualisation et rapports interactifs.\n\n\n\nLogiciels statistiques\n\nSAS : traitements statistiques avancés.\nR : statistiques et analyse de données.\nExcel : analyses et visualisations simples.\n\n\n\nBases de données\n\nOracle : SGBD relationnel pour environnements complexes.\nAccess : SGBD Microsoft pour bases de petite à moyenne taille.\nMySQL : base relationnelle open-source pour le web.\nTalend : intégration de données (ETL).\n\n\n\nOutils Web\n\nHTML : structuration du contenu web.\nCSS : mise en forme des pages web."
+  },
+  {
+    "objectID": "competences.html",
+    "href": "competences.html",
+    "title": "Compétences",
+    "section": "",
+    "text": "Le BUT Science des Données s’articule autour de quatre grandes compétences.\n\n\nModéliser\nConcevoir des modèles statistiques adaptés à des jeux de données complexes pour effectuer des prévisions et analyser des tendances.\n\n\nTraiter\nUtiliser des méthodes avancées d’analyse de données pour fournir des recommandations décisionnelles fondées sur des résultats quantitatifs et qualitatifs.\n\n\nAnalyser\nAppliquer des techniques statistiques pour extraire des résultats significatifs, valider des hypothèses et tester des modèles dans des contextes variés.\n\n\nValoriser\nPrésenter et communiquer des résultats analytiques via des visualisations claires, des rapports détaillés et des recommandations adaptées aux besoins des parties prenantes."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Bienvenue sur mon portfolio",
+    "section": "",
+    "text": "Je suis actuellement étudiante en BUT Science des Données à l’IUT de Vannes (Université Bretagne Sud), parcours Exploration et Modélisation Statistique.\nPassionnée par l’analyse de données, je m’intéresse à son application dans des domaines variés, notamment le médical, l’économie et le social.\nJe développe des compétences solides en modélisation statistique, traitement de données et analyse décisionnelle avec des outils comme R, Python, SQL, Power BI et SAS.\nN’hésitez pas à explorer les différentes pages pour en savoir plus sur mon parcours, mes projets et mes expériences. Vous pouvez également me contacter par e-mail à l’adresse suivante : essabrisara03@gmail.com."
+  },
+  {
+    "objectID": "projet1.html",
+    "href": "projet1.html",
+    "title": "Production de données et présentation en anglais d’un territoire économique",
+    "section": "",
+    "text": "Ce projet avait pour objectif d’étudier les opportunités d’expansion internationale d’une entreprise française en identifiant un nouveau marché potentiel.\nEn équipe de trois, nous avons choisi Doctolib, plateforme française de prise de rendez-vous médicaux et de téléconsultation, et exploré l’opportunité de son implantation au Maroc. L’ensemble du travail a été réalisé et présenté en anglais. La démarche nous a amenés à :\n\nÉtudier le marché mondial de la santé numérique et son évolution (monde vs Europe).\nAnalyser le marché marocain : densité de population par région, nombre de médecins (public / privé), PIB par habitant.\nRéaliser une analyse PESTEL du Maroc pour évaluer l’environnement d’implantation.\nÉtudier la concurrence locale, notamment DabaDoc, principal concurrent, avec une comparaison des offres, des tarifs et des chiffres d’affaires.\nIdentifier les opportunités, bénéfices et risques d’une implantation."
+  },
+  {
+    "objectID": "projet1.html#présentation-générale",
+    "href": "projet1.html#présentation-générale",
+    "title": "Production de données et présentation en anglais d’un territoire économique",
+    "section": "",
+    "text": "Ce projet avait pour objectif d’étudier les opportunités d’expansion internationale d’une entreprise française en identifiant un nouveau marché potentiel.\nEn équipe de trois, nous avons choisi Doctolib, plateforme française de prise de rendez-vous médicaux et de téléconsultation, et exploré l’opportunité de son implantation au Maroc. L’ensemble du travail a été réalisé et présenté en anglais. La démarche nous a amenés à :\n\nÉtudier le marché mondial de la santé numérique et son évolution (monde vs Europe).\nAnalyser le marché marocain : densité de population par région, nombre de médecins (public / privé), PIB par habitant.\nRéaliser une analyse PESTEL du Maroc pour évaluer l’environnement d’implantation.\nÉtudier la concurrence locale, notamment DabaDoc, principal concurrent, avec une comparaison des offres, des tarifs et des chiffres d’affaires.\nIdentifier les opportunités, bénéfices et risques d’une implantation."
+  },
+  {
+    "objectID": "projet1.html#ma-contribution",
+    "href": "projet1.html#ma-contribution",
+    "title": "Production de données et présentation en anglais d’un territoire économique",
+    "section": "👤 Ma contribution",
+    "text": "👤 Ma contribution\nAu sein de l’équipe, j’ai personnellement réalisé :\n\nL’analyse PESTEL (Politique, Économique, Socioculturel, Technologique, Écologique, Légal) du marché marocain, en intégrant des éléments concrets comme la conformité à la loi marocaine 09-08 sur la protection des données.\nL’étude de la concurrence, en comparant l’offre et le positionnement de Doctolib avec ceux de DabaDoc (services, grilles tarifaires, taille et chiffre d’affaires).\nLa conception des diapositives de la présentation.\nLa traduction en anglais et la présentation orale de mes parties."
+  },
+  {
+    "objectID": "projet1.html#compétence-ciblée-valoriser-une-production-dans-un-contexte-professionnel",
+    "href": "projet1.html#compétence-ciblée-valoriser-une-production-dans-un-contexte-professionnel",
+    "title": "Production de données et présentation en anglais d’un territoire économique",
+    "section": "🚀 Compétence ciblée — Valoriser une production dans un contexte professionnel",
+    "text": "🚀 Compétence ciblée — Valoriser une production dans un contexte professionnel\nCe projet m’a permis de monter en compétences dans la valorisation d’une production dans un contexte professionnel. J’ai appris à :\n\nRechercher et structurer des données issues de sources externes (Statista, Ministère de la Santé du Maroc, études de marché) pour alimenter une analyse.\nSynthétiser ces informations en résultats clairs et chiffres clés (densité, démographie médicale, PIB, tarifs concurrents).\nRestituer ces résultats dans une langue étrangère, avec un vocabulaire technique adapté."
+  },
+  {
+    "objectID": "projet1.html#apprentissages",
+    "href": "projet1.html#apprentissages",
+    "title": "Production de données et présentation en anglais d’un territoire économique",
+    "section": "📈 Apprentissages",
+    "text": "📈 Apprentissages\nÀ l’issue de ce projet, j’ai progressé sur :\n\nLa contextualisation des données d’un territoire économique étranger.\nL’enrichissement de mon vocabulaire technique en anglais.\nLa découverte de sources de données professionnelles utiles aux études de marché.\nL’importance de la datavisualisation (cartes de densité, graphiques d’évolution, comparatifs) pour mettre en évidence les indicateurs clés."
+  },
+  {
+    "objectID": "projet1.html#preuves-des-compétences-acquises",
+    "href": "projet1.html#preuves-des-compétences-acquises",
+    "title": "Production de données et présentation en anglais d’un territoire économique",
+    "section": "📸 Preuves des compétences acquises",
+    "text": "📸 Preuves des compétences acquises\n\n\n Analyse PESTEL du Maroc (volet politique, économique, social)\n\n\n Analyse PESTEL du Maroc (volet technologique, environnemental, légal)\n\n\n Densité de population du Maroc par région\n\n\n Démographie médicale : médecins public / privé\n\n\n Évolution du PIB par habitant du Maroc\n\n\n Comparatif Doctolib / DabaDoc : taille et chiffre d’affaires\n\n\n← Retour aux projets"
+  },
+  {
+    "objectID": "projet3.html",
+    "href": "projet3.html",
+    "title": "Description et prévision de données temporelles",
+    "section": "",
+    "text": "Ce projet (SAÉ3.03) portait sur l’analyse et la prévision de séries temporelles. Avec mon équipe — Agathe Dubois, Carl Penven, Mohamed Taha Tiyal et moi-même — nous avons étudié l’Indice des Prix à la Consommation Harmonisé (IPCH) appliqué aux articles d’habillement et chaussures (catégorie COICOP 03 d’Eurostat).\nL’objectif : décrire l’évolution des prix du textile sur près de trente ans (1996–2025), puis prévoir leur trajectoire pour 2026, en comparant trois zones — la France, la Norvège et l’Union européenne.\nLes données proviennent d’Eurostat : des séries mensuelles, en base 2015 = 100, strictement comparables entre pays. La question de fond : comment les dynamiques de prix vont-elles évoluer, et en quoi la période récente (2020–2025) se distingue-t-elle des évolutions antérieures ?"
+  },
+  {
+    "objectID": "projet3.html#présentation-générale",
+    "href": "projet3.html#présentation-générale",
+    "title": "Description et prévision de données temporelles",
+    "section": "",
+    "text": "Ce projet (SAÉ3.03) portait sur l’analyse et la prévision de séries temporelles. Avec mon équipe — Agathe Dubois, Carl Penven, Mohamed Taha Tiyal et moi-même — nous avons étudié l’Indice des Prix à la Consommation Harmonisé (IPCH) appliqué aux articles d’habillement et chaussures (catégorie COICOP 03 d’Eurostat).\nL’objectif : décrire l’évolution des prix du textile sur près de trente ans (1996–2025), puis prévoir leur trajectoire pour 2026, en comparant trois zones — la France, la Norvège et l’Union européenne.\nLes données proviennent d’Eurostat : des séries mensuelles, en base 2015 = 100, strictement comparables entre pays. La question de fond : comment les dynamiques de prix vont-elles évoluer, et en quoi la période récente (2020–2025) se distingue-t-elle des évolutions antérieures ?"
+  },
+  {
+    "objectID": "projet3.html#ma-contribution",
+    "href": "projet3.html#ma-contribution",
+    "title": "Description et prévision de données temporelles",
+    "section": "👤 Ma contribution",
+    "text": "👤 Ma contribution\nC’était un travail d’équipe à quatre — nous avons tous touché à l’ensemble du projet. Je me suis particulièrement investie sur la partie modélisation : la comparaison entre modèle paramétrique et non paramétrique, le choix et le réentraînement des modèles de lissage, et l’interprétation des prévisions zone par zone. J’ai aussi contribué à la rédaction du rapport (en français et en anglais pour le résumé)."
+  },
+  {
+    "objectID": "projet3.html#compétence-ciblée-modéliser",
+    "href": "projet3.html#compétence-ciblée-modéliser",
+    "title": "Description et prévision de données temporelles",
+    "section": "🚀 Compétence ciblée : Modéliser",
+    "text": "🚀 Compétence ciblée : Modéliser\nLe cœur du projet était méthodologique. Notre démarche :\nDescription des séries. Les trois séries présentent des dynamiques contrastées : tendance à la hausse pour la France et l’UE (accélérée depuis 2020), mais baisse marquée puis stabilisation pour la Norvège. Toutes montrent une saisonnalité régulière, liée aux deux périodes de soldes (hiver et été).\nChoix de la période d’apprentissage. Plutôt que toute l’historique, nous avons réentraîné nos modèles sur 2020–2025, pour que les paramètres reflètent la dynamique inflationniste récente plutôt qu’une moyenne lissée par des années de faible inflation.\nComparaison paramétrique vs non paramétrique. Nous avons confronté un modèle paramétrique et un modèle non paramétrique en testant leurs estimations sur les 10 premiers mois de 2025 (données réelles disponibles), puis calculé des indicateurs de comparaison. Le modèle non paramétrique reproduisait mieux la réalité — c’est lui que nous avons retenu.\nModèles finaux retenus : Holt-Winters pour la France et l’UE, ETS pour la Norvège — des modèles de lissage exponentiel avec saisonnalité, choisis pour leur capacité à reproduire à la fois le niveau et le profil intra-annuel tout en restant parcimonieux."
+  },
+  {
+    "objectID": "projet3.html#ce-que-jen-ai-retiré",
+    "href": "projet3.html#ce-que-jen-ai-retiré",
+    "title": "Description et prévision de données temporelles",
+    "section": "📈 Ce que j’en ai retiré",
+    "text": "📈 Ce que j’en ai retiré\nCe projet m’a appris à ne pas appliquer un modèle à l’aveugle, mais à le valider sur des données réelles avant de produire des prévisions. La comparaison systématique paramétrique / non paramétrique, et le choix de la fenêtre d’apprentissage, ont été des décisions structurantes que j’ai apprises à justifier.\nJ’ai aussi consolidé ma maîtrise des séries temporelles sous R : décomposition tendance / saisonnalité, lissage exponentiel, fan charts pour visualiser l’incertitude des prévisions. Côté résultats, nos projections 2026 confirment la continuité des tendances : l’UE garde les indices les plus élevés (moyenne 114,3), suivie de la France (108,3) et de la Norvège (100,7), avec une amplitude saisonnière plus modérée pour cette dernière."
+  },
+  {
+    "objectID": "projet3.html#preuves-des-compétences-acquises",
+    "href": "projet3.html#preuves-des-compétences-acquises",
+    "title": "Description et prévision de données temporelles",
+    "section": "📸 Preuves des compétences acquises",
+    "text": "📸 Preuves des compétences acquises\n\n\n Comparaison des modèles : paramétrique vs non paramétrique testés sur les valeurs réelles de 2025 — base du choix méthodologique\n\n\n Synthèse : historique 2020–2025 et prévisions 2026 pour les trois zones\n\n\n Prévisions 2026 : fan charts visualisant l’incertitude (Holt-Winters / ETS)\n\n\n Séries historiques 1996–2025 : France, Norvège, Union européenne\n\n\n Profil saisonnier : évolution mensuelle de l’IPCH français par année\n\n\n Carte choroplèthe : moyennes annuelles de l’IPCH en Europe (2024)\n\n\n← Retour aux projets"
+  },
+  {
+    "objectID": "projets.html",
+    "href": "projets.html",
+    "title": "Projets",
+    "section": "",
+    "text": "Mes projets académiques réalisés au cours du BUT Science des Données. Cliquez sur une carte pour découvrir le détail de chaque projet.\n\n\nProduction de données & présentation en anglais\nÉtude de marché pour l’expansion internationale d’une entreprise, restituée en anglais.\nValorisation\n\n\nReporting d’une analyse multivariée\nExploration d’un jeu de données multidimensionnel par méthodes factorielles et classification.\nTraitement\n\n\nDescription et prévision de données temporelles\nAnalyse d’une série temporelle et prévision de ses valeurs futures.\nAnalyse\n\n\nExpliquer ou prédire une variable quantitative\nModélisation d’une variable à partir de plusieurs facteurs explicatifs.\nModélisation"
+  }
+]
