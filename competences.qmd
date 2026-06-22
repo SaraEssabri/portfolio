@@ -1,0 +1,35 @@
+---
+title: "Compétences"
+---
+
+Le BUT Science des Données s'articule autour de quatre grandes compétences.
+
+::: {.cartes}
+
+::: {.carte}
+### Modéliser
+Concevoir des modèles statistiques adaptés à des jeux de données complexes pour
+effectuer des prévisions et analyser des tendances.
+:::
+
+::: {.carte}
+### Traiter
+Utiliser des méthodes avancées d'analyse de données pour fournir des
+recommandations décisionnelles fondées sur des résultats quantitatifs et
+qualitatifs.
+:::
+
+::: {.carte}
+### Analyser
+Appliquer des techniques statistiques pour extraire des résultats significatifs,
+valider des hypothèses et tester des modèles dans des contextes variés.
+:::
+
+::: {.carte}
+### Valoriser
+Présenter et communiquer des résultats analytiques via des visualisations
+claires, des rapports détaillés et des recommandations adaptées aux besoins des
+parties prenantes.
+:::
+
+:::

@@ -1,0 +1,71 @@
+---
+title: "Description et prévision de données temporelles"
+---
+
+## 📌 Présentation générale
+
+Ce projet (SAÉ3.03) portait sur l'**analyse et la prévision de séries temporelles**. Avec mon équipe — Agathe Dubois, Carl Penven, Mohamed Taha Tiyal et moi-même — nous avons étudié l'**Indice des Prix à la Consommation Harmonisé (IPCH)** appliqué aux articles d'habillement et chaussures (catégorie COICOP 03 d'Eurostat).
+
+L'objectif : décrire l'évolution des prix du textile sur près de trente ans (1996–2025), puis prévoir leur trajectoire pour 2026, en comparant trois zones — la **France**, la **Norvège** et l'**Union européenne**.
+
+Les données proviennent d'Eurostat : des séries mensuelles, en base 2015 = 100, strictement comparables entre pays. La question de fond : comment les dynamiques de prix vont-elles évoluer, et en quoi la période récente (2020–2025) se distingue-t-elle des évolutions antérieures ?
+
+## 👤 Ma contribution
+
+C'était un travail d'équipe à quatre — nous avons tous touché à l'ensemble du projet. Je me suis particulièrement investie sur la **partie modélisation** : la comparaison entre modèle paramétrique et non paramétrique, le choix et le réentraînement des modèles de lissage, et l'interprétation des prévisions zone par zone. J'ai aussi contribué à la rédaction du rapport (en français et en anglais pour le résumé).
+
+## 🚀 Compétence ciblée : Modéliser
+
+Le cœur du projet était méthodologique. Notre démarche :
+
+**Description des séries.** Les trois séries présentent des dynamiques contrastées : tendance à la hausse pour la France et l'UE (accélérée depuis 2020), mais baisse marquée puis stabilisation pour la Norvège. Toutes montrent une saisonnalité régulière, liée aux deux périodes de soldes (hiver et été).
+
+**Choix de la période d'apprentissage.** Plutôt que toute l'historique, nous avons réentraîné nos modèles sur 2020–2025, pour que les paramètres reflètent la dynamique inflationniste récente plutôt qu'une moyenne lissée par des années de faible inflation.
+
+**Comparaison paramétrique vs non paramétrique.** Nous avons confronté un modèle paramétrique et un modèle non paramétrique en testant leurs estimations sur les 10 premiers mois de 2025 (données réelles disponibles), puis calculé des indicateurs de comparaison. Le modèle non paramétrique reproduisait mieux la réalité — c'est lui que nous avons retenu.
+
+**Modèles finaux retenus :** Holt-Winters pour la France et l'UE, ETS pour la Norvège — des modèles de lissage exponentiel avec saisonnalité, choisis pour leur capacité à reproduire à la fois le niveau et le profil intra-annuel tout en restant parcimonieux.
+
+## 📈 Ce que j'en ai retiré
+
+Ce projet m'a appris à **ne pas appliquer un modèle à l'aveugle**, mais à le valider sur des données réelles avant de produire des prévisions. La comparaison systématique paramétrique / non paramétrique, et le choix de la fenêtre d'apprentissage, ont été des décisions structurantes que j'ai apprises à justifier.
+
+J'ai aussi consolidé ma maîtrise des séries temporelles sous R : décomposition tendance / saisonnalité, lissage exponentiel, fan charts pour visualiser l'incertitude des prévisions. Côté résultats, nos projections 2026 confirment la continuité des tendances : l'UE garde les indices les plus élevés (moyenne 114,3), suivie de la France (108,3) et de la Norvège (100,7), avec une amplitude saisonnière plus modérée pour cette dernière.
+
+## 📸 Preuves des compétences acquises
+
+::: {.cartes}
+
+::: {.carte}
+![](images/comparaison-modeles.jpg)
+**Comparaison des modèles** : paramétrique vs non paramétrique testés sur les valeurs réelles de 2025 — base du choix méthodologique
+:::
+
+::: {.carte}
+![](images/historique-vs-previsions.jpg)
+**Synthèse** : historique 2020–2025 et prévisions 2026 pour les trois zones
+:::
+
+::: {.carte}
+![](images/fan-charts-2026.jpg)
+**Prévisions 2026** : fan charts visualisant l'incertitude (Holt-Winters / ETS)
+:::
+
+::: {.carte}
+![](images/evolution-historique.jpg)
+**Séries historiques 1996–2025** : France, Norvège, Union européenne
+:::
+
+::: {.carte}
+![](images/saisonnalite-france.jpg)
+**Profil saisonnier** : évolution mensuelle de l'IPCH français par année
+:::
+
+::: {.carte}
+![](images/carte-europe-2024.jpg)
+**Carte choroplèthe** : moyennes annuelles de l'IPCH en Europe (2024)
+:::
+
+:::
+
+[← Retour aux projets](projets.qmd)

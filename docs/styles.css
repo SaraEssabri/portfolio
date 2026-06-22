@@ -1,0 +1,63 @@
+/* ===== Couleurs du site ===== */
+:root {
+  --bleu: #185FA5;
+  --bleu-clair: #E6F1FB;
+  --bleu-fonce: #0C447C;
+}
+
+.navbar {
+  background-color: var(--bleu) !important;
+}
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: #ffffff !important;
+}
+
+/* ===== Grille de cartes ===== */
+.cartes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.carte {
+  background: #ffffff;
+  border: 1px solid #e6e6e6;
+  border-top: 3px solid var(--bleu);
+  border-radius: 12px;
+  padding: 1.25rem;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.carte:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,.08);
+}
+.carte h3 {
+  color: var(--bleu-fonce);
+  margin-top: 0;
+  border: none;
+  padding: 0;
+}
+.carte .tag {
+  display: inline-block;
+  background: var(--bleu-clair);
+  color: var(--bleu-fonce);
+  font-size: .8rem;
+  padding: 2px 10px;
+  border-radius: 20px;
+  margin-top: .6rem;
+}
+
+h2 {
+  border-bottom: 2px solid var(--bleu-clair);
+  padding-bottom: .3rem;
+  margin-top: 2rem;
+}
+
+.carte img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: .6rem;
+  border: 1px solid #eee;
+}

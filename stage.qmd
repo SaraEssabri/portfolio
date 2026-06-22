@@ -1,0 +1,56 @@
+---
+title: "Stages & expériences"
+---
+
+## 📌 Stage — Ministère de la Justice (SSER)
+
+**Nantes · avril – juin 2025 · 12 semaines**
+
+Stage de fin de deuxième année réalisé au sein du **Service de la statistique, des études et de la recherche (SSER)** du Ministère de la Justice, sous la responsabilité d'Arthur Lepan (Responsable enquête) et d'Élise Hamelin (cheffe de bureau).
+
+Le SSER est le service statistique ministériel chargé de produire les statistiques publiques de la Justice : il collecte, contrôle et diffuse les données sur l'activité judiciaire (civile, pénale, application des peines), et publie des notes et études à destination des décideurs publics et du grand public.
+
+Mon stage s'est articulé autour de **deux missions complémentaires** : l'une centrée sur la **fiabilisation des données** en amont de leur diffusion, l'autre sur la **modernisation de la production** des notes statistiques.
+
+
+## Mission 1 — Tableau de bord générique de contrôle qualité
+
+**Le besoin.** Avant diffusion, chaque enquête statistique doit être contrôlée (cohérence, valeurs aberrantes, ruptures de série). Ces contrôles étaient jusque-là dispersés et refaits manuellement pour chaque enquête.
+
+**Ce que j'ai conçu.** Un tableau de bord **générique** en R / Shiny / Quarto, capable de s'appliquer à n'importe quelle enquête sans réécrire l'outil :
+
+- piloté par des **fichiers de configuration YAML** (un par enquête), qui décrivent les contrôles à exécuter ;
+- connecté aux bases **Oracle et PostgreSQL** via dbplyr, avec des requêtes paresseuses (lazy) traduites en SQL ;
+- un système de **dispatch par convention de nommage** : les fonctions de contrôle sont appelées dynamiquement selon leur nom, ce qui permet d'ajouter une enquête en écrivant son YAML et ses fonctions de contrôle R, sans modifier le cœur de l'outil ;
+- un **signalement à deux niveaux** (alertes simples / erreurs bloquantes) restitué dans une interface bslib avec tableaux mis en forme.
+
+L'outil a été appliqué à plusieurs enquêtes du service (délégués du procureur, médiateurs, conciliateurs, cadres du parquet…).
+
+## Mission 2 — Note statistique annuelle « delmed »
+
+**Le besoin.** Deux enquêtes voisines — les **délégués du procureur** et les **médiateurs civils** — faisaient l'objet de deux notes séparées, avec du code redondant et difficile à maintenir d'une année sur l'autre.
+
+**Ce que j'ai fait.** J'ai reconstruit une **note unifiée « delmed »** en Quarto :
+
+- **fusion des deux publications** en une architecture modulaire, où chaque section analytique (organisation des convocations, volumes d'activité, issues des mesures) est un module réutilisable ;
+- construction d'un **panel historique 2021–2025** combinant des sources de données hétérogènes via une table de correspondance ;
+- utilisation des **fonctions de mise en forme maison du service** (thème graphique, palette, légendes normalisées) pour des visualisations ggplot2 conformes à la charte.
+
+Le résultat : une note plus rapide à reproduire chaque année et un code partagé entre les deux enquêtes.
+
+## 🚀 Compétences mobilisées
+
+::: {.carte}
+**Plusieurs compétences du BUT mobilisées en contexte professionnel :**
+
+- **Administrer** des données provenant de bases hétérogènes (Oracle, PostgreSQL) et automatiser leur contrôle.
+- **Analyser** et restituer des données statistiques publiques dans des notes destinées à des décideurs.
+- **Gérer** un projet de développement réutilisable (architecture générique, configuration, documentation).
+- **Valoriser** un travail technique : documentation, restitution orale (soutenance) et écrite (rapport de stage).
+:::
+
+## 📸 Confidentialité
+
+::: {.carte}
+Les missions de ce stage portaient sur des **données judiciaires confidentielles**. Aucune capture d'écran, donnée réelle ou résultat chiffré n'est reproduit ici. Les éléments présentés se limitent à une description méthodologique et technique du travail réalisé.
+:::

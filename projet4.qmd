@@ -1,0 +1,109 @@
+---
+title: "Émissions de CO₂ et de NOx — Régression linéaire multiple"
+---
+
+[← Retour aux projets](projets.qmd)
+
+## 📌 Présentation générale
+
+Projet de modélisation statistique mené en groupe dans le cadre de la ressource **Modélisation** du BUT Science des Données. L'objectif : **identifier et quantifier les facteurs techniques qui expliquent les émissions polluantes** des véhicules BMW et Renault commercialisés en France, à partir des données d'homologation de l'ADEME.
+
+Le projet modélise successivement **deux polluants aux origines chimiques distinctes** :
+
+- le **CO₂** (gaz à effet de serre, lié à la consommation de carburant),
+- les **NOx** (oxydes d'azote, polluants locaux liés aux conditions de combustion).
+
+::: {.tag}
+Régression linéaire multiple
+:::
+::: {.tag}
+Sélection backward (AIC)
+:::
+::: {.tag}
+Validation croisée K-fold
+:::
+::: {.tag}
+Diagnostic des résidus
+:::
+::: {.tag}
+R / ggplot2
+:::
+
+## Les données
+
+Source : **ADEME / UTAC**, en open data sur data.gouv.fr. Le jeu brut contient 20 880 véhicules ; après filtrage sur BMW et Renault, nettoyage et recodages, l'échantillon final retenu est de **1 340 véhicules**.
+
+Le travail de préparation a été conséquent : suppression des variables redondantes (consommations, quasi-colinéaires avec le CO₂) et non informatives, gestion des valeurs manquantes, et **recodage des variables qualitatives** — construction d'une variable `categorie` (Berline, Citadine, Monospace, SUV/Sport, Utilitaire) à partir des libellés de modèles, regroupement des types de boîte et des énergies. Les véhicules hybrides et électriques ont été exclus pour garder un échantillon homogène sur le plan thermique.
+
+## 👤 Ma contribution
+
+Le projet a été mené à trois sans répartition figée : nous avons travaillé ensemble sur l'ensemble des étapes. J'ai notamment contribué à :
+
+- la **préparation et le recodage des données** (construction de `categorie`, regroupement des modalités, traitement des valeurs manquantes) ;
+- l'écriture du **code R de modélisation** : découpage train/test (70/30), régression multiple, sélection backward par AIC, validation croisée K-fold répétée ;
+- le **diagnostic des hypothèses** (normalité, homoscédasticité) et la décision de **transformer les NOx en logarithme** pour corriger l'hétéroscédasticité ;
+- l'**interprétation des coefficients** et la rédaction des conclusions, en particulier l'analyse du retournement de signe entre les deux modèles.
+
+## 🚀 Compétence ciblée
+
+::: {.carte}
+**Modéliser** — Proposer un modèle statistique adapté à une problématique, l'estimer, l'évaluer et l'interpréter.
+
+**Apprentissages critiques :**
+
+- AC : choisir une méthode de modélisation adaptée à la nature des variables et à l'objectif (explication / prédiction)
+- AC : estimer et sélectionner un modèle parcimonieux (sélection backward, critère AIC)
+- AC : vérifier les hypothèses d'un modèle et appliquer une transformation corrective si nécessaire
+- AC : évaluer la qualité prédictive d'un modèle (RMSE train/test, validation croisée) et interpréter les résultats
+:::
+
+## 📈 Démarche et résultats clés
+
+**Modèle CO₂.** La régression sur `co2_mixte` donne un **R² ajusté de 0,876** — le modèle explique plus de 85 % de la variabilité. Les déterminants principaux sont la **puissance**, la **masse** et la **catégorie** du véhicule. Toutes les hypothèses du modèle linéaire (MCO) sont vérifiées, sans transformation.
+
+**Modèle NOx.** Appliqué directement, le modèle **viole la normalité et l'homoscédasticité** (structure en entonnoir des résidus, due à quelques diesels très émetteurs). Une **transformation logarithmique** de la variable cible corrige ces violations : les coefficients s'interprètent alors comme des **effets proportionnels** sur les NOx.
+
+**Le résultat le plus marquant — le retournement de signe.** Le coefficient de l'énergie (Essence vs Diesel) **change de signe entre les deux modèles** :
+
+- pour le **CO₂**, l'essence émet **davantage** que le diesel (meilleur rendement thermique du diesel) ;
+- pour les **NOx**, l'essence émet **bien moins** (la combustion diesel, plus chaude et sous haute pression, favorise la formation d'oxydes d'azote).
+
+Ce résultat illustre concrètement le **compromis réglementaire CO₂/NOx** : réduire un polluant en aggrave un autre, ce qui justifie la trajectoire vers l'hybridation et l'électrification.
+
+## 📸 Preuves
+
+::: {.cartes}
+
+::: {.carte}
+**Distribution du CO₂**
+
+![](images/distrib_co2.png)
+
+Distribution légèrement asymétrique à droite — régression applicable sans transformation.
+:::
+
+::: {.carte}
+**Coefficients du modèle CO₂ (IC 95 %)**
+
+![](images/forest_co2.png)
+
+Forest plot du modèle final : énergie, catégorie et masse ressortent comme principaux leviers.
+:::
+
+::: {.carte}
+**Distribution des NOx**
+
+![](images/distrib_nox.png)
+
+Forte asymétrie à droite (queue lourde) — d'où la transformation logarithmique.
+:::
+
+::: {.carte}
+**Coefficients du modèle log(NOx) (IC 95 %)**
+
+![](images/forest_nox.png)
+
+L'énergie (Essence vs Diesel) est cette fois fortement négative : le retournement de signe.
+:::
+
+:::

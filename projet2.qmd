@@ -1,0 +1,97 @@
+---
+title: "Reporting d'une analyse multivariée"
+---
+
+## 📌 Présentation générale
+
+Dans le cadre de la SAÉ « Reporting d'une analyse multivariée », nous avons conçu
+en équipe un **outil de restitution automatisée** d'une analyse exploratoire de
+données, répondant à une problématique marketing : **comment mieux cibler les
+actions marketing ?**
+
+À partir d'un jeu de données de **2 240 clients** d'un supermarché (29 variables
+socio-démographiques et d'achat, 6 campagnes marketing — *Customer Personality
+Analysis*, Kaggle), l'objectif était de **segmenter les clients selon leurs
+habitudes d'achat** et de produire des recommandations exploitables.
+
+Le projet illustre la complémentarité entre **méthodes factorielles** (ACP) et
+**classification non supervisée** (K-means), restituée dans une **application
+Shiny** interactive.
+
+🔗 [Voir l'application Shiny](https://mainalenours.shinyapps.io/Campagne_marketing/)
+
+## 👤 Ma contribution
+
+Le projet a été mené à trois et nous avons toutes contribué à l'ensemble. Je me
+suis plus particulièrement investie sur :
+
+- Le **prétraitement des données** : imputation des revenus manquants par la
+  médiane, suppression des valeurs aberrantes, recodage des modalités et création
+  de variables dérivées (âge, ancienneté, dépenses totales, taux d'achat en
+  promotion…).
+- La **segmentation** : standardisation, **ACP** (17 variables réduites à 5
+  composantes principales) puis **K-means** (k=6), avec une sous-segmentation du
+  cluster le plus large.
+- La **restitution dans l'application Shiny** : mise en forme des résultats et des
+  visualisations pour l'utilisateur final.
+
+## 🚀 Compétence ciblée — Analyser statistiquement les données
+
+Ce projet m'a permis de progresser dans l'**analyse statistique multivariée** et
+sa restitution. J'ai appris à :
+
+- Mener une **démarche d'analyse exploratoire complète** sur des données réelles,
+  de la préparation à l'interprétation.
+- Articuler **méthodes factorielles et classification** : utiliser l'ACP en amont
+  du K-means pour réduire le bruit et la corrélation entre variables, et obtenir
+  des clusters plus stables et interprétables.
+- **Automatiser le reporting** pour répondre au caractère récurrent des analyses,
+  via des fonctions qui nomment les clusters, calculent un score de churn et
+  génèrent des recommandations métier qui s'adaptent aux données.
+
+## 📈 Apprentissages
+
+À l'issue de ce projet, j'ai progressé sur :
+
+- La **préparation rigoureuse des données** en vue d'une analyse multivariée.
+- Le **choix argumenté d'une méthode statistique** adaptée au besoin métier.
+- La **mise en récit des résultats** pour aboutir à une décision motivée
+  (comprendre les profils, anticiper le départ des clients, agir par canal).
+
+## 📸 Preuves des compétences acquises
+
+::: {.cartes}
+
+::: {.carte}
+![](images/shiny-accueil.png)
+**Application Shiny — Accueil** : vue d'ensemble de la base (clients à risque, dépense moyenne, chiffre d'affaires)
+:::
+
+::: {.carte}
+![](images/shiny-profils-clients.png)
+**Application Shiny — Profils clients** : les 6 segments nommés automatiquement avec leurs caractéristiques
+:::
+
+::: {.carte}
+![](images/methode-acp-kmeans.jpg)
+**Méthode de segmentation** : ACP + K-means
+:::
+
+::: {.carte}
+![](images/contexte-donnees.jpg)
+**Contexte & données** : 2 240 clients, 29 variables, 6 campagnes
+:::
+
+::: {.carte}
+![](images/pretraitement.jpg)
+**Prétraitement** : nettoyage et variables dérivées
+:::
+
+::: {.carte}
+![](images/mecanismes-code.jpg)
+**Mécanismes du code** : nommage des clusters, score de churn, recommandations
+:::
+
+:::
+
+[← Retour aux projets](projets.qmd)

@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Sara Essabri - Portfolio"
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd
+        text: Accueil
+      - href: competences.qmd
+        text: Compétences
+      - href: projets.qmd
+        text: Projets
+      - href: logiciels.qmd
+        text: Logiciels
+      - href: stage.qmd
+        text: Stage
+    right:
+      - icon: linkedin
+        href: www.linkedin.com/in/sara-essabri-1851b4334/
+        text: LinkedIn
+  page-footer:
+    center: "© 2026 — Portfolio Sara Essabri"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    page-layout: full

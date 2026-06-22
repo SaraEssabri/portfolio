@@ -1,0 +1,25 @@
+---
+title: "Bienvenue sur mon portfolio"
+about:
+  template: trestles
+  image: images/photocvpro.jpg
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/sara-essabri-1851b4334/
+---
+
+Je suis actuellement étudiante en **BUT Science des Données** à l'IUT de Vannes
+(Université Bretagne Sud), parcours Exploration et Modélisation Statistique.
+
+Passionnée par l'analyse de données, je m'intéresse à son application dans des
+domaines variés, notamment le **médical, l'économie et le social**.
+
+Je développe des compétences solides en **modélisation statistique, traitement
+de données et analyse décisionnelle** avec des outils comme **R, Python, SQL,
+Power BI et SAS**.
+
+N'hésitez pas à explorer les différentes pages pour en savoir plus sur mon
+parcours, mes projets et mes expériences. Vous pouvez également me contacter par
+e-mail à l'adresse suivante : [essabrisara03@gmail.com](mailto:essabrisara03@gmail.com).

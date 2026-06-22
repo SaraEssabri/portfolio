@@ -1,0 +1,42 @@
+---
+title: "Logiciels"
+---
+
+Les outils et logiciels que j'utilise pour le traitement et l'analyse de données.
+
+::: {.cartes}
+
+::: {.carte}
+### Langages de programmation
+- **Python** : développement d'algorithmes et analyse de données.
+- **VBA** : automatisation de tâches dans Excel et les applications Microsoft.
+:::
+
+::: {.carte}
+### Extraction & tableaux de bord
+- **QGIS** : cartographie et analyse géospatiale.
+- **Power BI** : visualisation et rapports interactifs.
+:::
+
+::: {.carte}
+### Logiciels statistiques
+- **SAS** : traitements statistiques avancés.
+- **R** : statistiques et analyse de données.
+- **Excel** : analyses et visualisations simples.
+:::
+
+::: {.carte}
+### Bases de données
+- **Oracle** : SGBD relationnel pour environnements complexes.
+- **Access** : SGBD Microsoft pour bases de petite à moyenne taille.
+- **MySQL** : base relationnelle open-source pour le web.
+- **Talend** : intégration de données (ETL).
+:::
+
+::: {.carte}
+### Outils Web
+- **HTML** : structuration du contenu web.
+- **CSS** : mise en forme des pages web.
+:::
+
+:::

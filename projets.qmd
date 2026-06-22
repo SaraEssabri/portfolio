@@ -1,0 +1,40 @@
+---
+title: "Projets"
+---
+
+Mes projets académiques réalisés au cours du BUT Science des Données. Cliquez sur
+une carte pour découvrir le détail de chaque projet.
+
+::: {.cartes}
+
+::: {.carte}
+### [Production de données & présentation en anglais](projet1.qmd)
+Étude de marché pour l'expansion internationale d'une entreprise, restituée en
+anglais.
+
+[Valorisation]{.tag}
+:::
+
+::: {.carte}
+### [Reporting d'une analyse multivariée](projet2.qmd)
+Exploration d'un jeu de données multidimensionnel par méthodes factorielles et
+classification.
+
+[Traitement]{.tag}
+:::
+
+::: {.carte}
+### [Description et prévision de données temporelles](projet3.qmd)
+Analyse d'une série temporelle et prévision de ses valeurs futures.
+
+[Analyse]{.tag}
+:::
+
+::: {.carte}
+### [Expliquer ou prédire une variable quantitative](projet4.qmd)
+Modélisation d'une variable à partir de plusieurs facteurs explicatifs.
+
+[Modélisation]{.tag}
+:::
+
+:::
